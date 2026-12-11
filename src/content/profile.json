@@ -1,26 +1,30 @@
 {
-  "name": "Your Name Here",
-  "bio": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque libero perferendis, laudantium saepe id neque praesentium quae dignissimos ex provident aut assumenda ratione nemo dicta ullam, dolores voluptate laborum explicabo.",
-  "links": [
+  "name": "Evelina Tischenko",
+  "bio": "This is the end of internet stress.",
+  "posts": [
     {
-      "label": "Website",
-      "href": "#",
-      "icon": "/images/icons/website.svg"
+      "title": "Hey There :]",
+      "body": "Welcome to my little page. There's always something happening around here. Below you can scroll through some of my projects!"
     },
     {
-      "label": "Social",
-      "href": "#",
-      "icon": "/images/icons/social.svg"
+      "title": "Get Out To Vote",
+      "body": "This is my first assignment at Eastern Washington University! It's so exciting knowing these will be out as posters for everyone to see. I'm very proud of the work I've done here, connecting the act of voting to something so real and dear to our hearts. I love to hike, I love visiting parks all over Spokane and the surrounding areas. If you want to see my poster out there in the world, it's currently up at Spokane City Hall!",
+      "image": "/images/posts/posts/1/image.png",
+      "imageAlt": "\"Voting Get You Here\" Social Media Poster"
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "href": "https://www.instagram.com/evelinatdesigns/"
     },
     {
       "label": "GitHub",
-      "href": "#",
-      "icon": "/images/icons/github.svg"
+      "href": "https://github.com/EvelinaTischenko"
     },
     {
       "label": "Contact",
-      "href": "mailto:you@example.com",
-      "icon": "/images/icons/contact.svg"
+      "href": "mailto:evelinatdesigns@gmail.com"
     }
   ]
 }

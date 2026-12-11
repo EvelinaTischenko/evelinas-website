@@ -40,6 +40,32 @@ export default config({
           directory: 'public/images/avatar',
           publicPath: '/images/avatar/',
         }),
+        posts: fields.array(
+          fields.object({
+            title: fields.text({
+              label: 'Title',
+              validation: { length: { min: 1 } },
+            }),
+            body: fields.text({
+              label: 'Post',
+              multiline: true,
+            }),
+            image: fields.image({
+              label: 'Image',
+              description: 'Optional. Displayed to the right of the post text without cropping.',
+              directory: 'public/images/posts',
+              publicPath: '/images/posts/',
+            }),
+            imageAlt: fields.text({
+              label: 'Image description',
+              description: 'Optional alt text describing the image.',
+            }),
+          }),
+          {
+            label: 'Posts',
+            itemLabel: (props) => props.fields.title.value || 'New post',
+          },
+        ),
         links: fields.array(
           fields.object({
             label: fields.text({

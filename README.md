@@ -8,9 +8,9 @@ A small, browser-based exercise for building a Linktree-style profile page with 
 
 This is an [Astro](https://astro.build) project with Tailwind CSS v4 (via `@tailwindcss/vite`) and [Keystatic](https://keystatic.com) as a Git-based CMS: local storage in development, [Keystatic Cloud](https://keystatic.cloud) on the deployed site.
 
-- `src/content/profile.json` — the page content (name, bio, avatar, links). Edit it in the Keystatic admin or by hand.
-- `keystatic.config.ts` — the Keystatic schema: a single **Profile** entry with name, bio, optional avatar image and a list of links (each with a label, URL and optional icon).
-- `src/pages/index.astro` — the links page. Reads the profile with Keystatic's reader API and renders the links with `profile.links.map(...)`.
+- `src/content/profile.json` — the page content (name, bio, avatar, links and posts). Edit it in the Keystatic admin or by hand.
+- `keystatic.config.ts` — the Keystatic schema: a single **Profile** entry with name, bio, optional avatar image, links and repeatable titled posts.
+- `src/pages/index.astro` — the links page. Reads the profile with Keystatic's reader API and renders links and posts from their respective lists.
 - `src/layouts/Layout.astro` — the HTML shell (`<head>`, `<body>` classes) and global stylesheet import.
 - `src/styles/global.css` — imports Tailwind and defines the shared `.link` button class.
 - `public/images/avatar/` — avatar images uploaded through Keystatic land here.
@@ -46,7 +46,7 @@ To connect a copy of this repo to Keystatic Cloud and Cloudflare, follow [SETUP.
 
 ## Make it yours
 
-Run `npm run dev`, open `/keystatic`, and edit **Profile**: set your name and bio, upload an avatar (a placeholder shows while it's empty), and add, reorder or remove links. Each link can have an optional icon, shown to the left of its label. Replace `you@example.com` in the Contact link with your email address; the `#` links are placeholders for real destinations. Commit the changed content files when you're done.
+Run `npm run dev`, open `/keystatic`, and edit **Profile**: set your name and bio, upload an avatar (a placeholder shows while it's empty), and add, reorder or remove links and posts. Each post has a title and body, plus an optional image shown on the right; posts with images can also have alt text. On the page, each post has its own border, and the profile stays in place while the posts pane scrolls independently. Each link can have an optional icon, shown to the left of its label. Replace `you@example.com` in the Contact link with your email address; the `#` links are placeholders for real destinations. Commit the changed content files when you're done.
 
 ## Accessibility
 

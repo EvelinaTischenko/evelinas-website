@@ -2,11 +2,115 @@
 
 @layer components {
   .link {
-    @apply flex items-center justify-center gap-3 rounded-lg border border-neutral-200 bg-white px-4 py-3 font-medium transition-colors hover:bg-neutral-100 focus-visible:outline-2 focus-visible:outline-offset-2 dark:border-neutral-800 dark:bg-neutral-900 dark:hover:bg-neutral-800;
+    @apply flex items-center justify-center gap-3 border border-neutral-200 bg-white px-4 py-3 font-medium transition-colors hover:bg-neutral-100 focus-visible:outline-2 focus-visible:outline-offset-2 dark:border-blue-950 dark:bg-neutral-900 dark:hover:bg-neutral-800;
   }
 
   /* Icon sits to the left of the label; shrink-0 keeps it square when the label wraps. */
   .link-icon {
     @apply size-5 shrink-0 object-contain;
+  }
+}
+body {
+  background-color: #D7E4EA;
+  color: #072c53;
+  text-wrap: pretty;
+}
+
+.profile-name {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.link {
+  background-color: #d7e4ea00;
+  font-family: "Bespoke Sans", sans-serif;
+  font-weight: 500;
+}
+.page-shell {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 5vw, 5rem);
+  height: 100dvh;
+  overflow: hidden;
+  padding: clamp(1.25rem, 4vw, 4rem);
+}
+
+.contact {
+  position: sticky;
+  top: 0;
+  align-self: start;
+  display: flex;
+  height: 100%;
+  min-height: 0;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.posts {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.post {
+  border: 3px solid #072c53;
+  padding: clamp(1rem, 2vw, 2rem);
+}
+
+.post--with-image {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(8rem, 38%);
+  align-items: start;
+  gap: 1rem;
+}
+
+.post-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 24rem;
+  object-fit: contain;
+}
+
+.post h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.post p {
+  margin-top: 0.5rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 700px) {
+  .page-shell {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr) minmax(0, 1.2fr);
+  }
+
+  .contact {
+    width: 100%;
+  }
+
+  .contact img {
+    width: clamp(5rem, 18vw, 8rem);
+    height: clamp(5rem, 18vw, 8rem);
+  }
+
+  .posts {
+    gap: 0.75rem;
+  }
+
+  .post--with-image {
+    grid-template-columns: minmax(0, 1fr) minmax(5rem, 35%);
+    gap: 0.75rem;
+  }
+
+  .post {
+    padding: 0.75rem;
   }
 }
