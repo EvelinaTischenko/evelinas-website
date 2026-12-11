@@ -18,11 +18,11 @@ const profile = await reader.singletons.profile.readOrThrow();
 
 // The avatar is optional in the admin. Keystatic stores an uploaded image as a
 // public path like /images/avatar/me.jpg; when none is set, use a placeholder.
-const avatar = profile.avatar ?? 'public/images/Professional Portrait.png';
+const avatar = profile.avatar ?? '/images/Professional%20Portrait.png';
 ---
 
 {/* Layout provides <html>, <head> and the styled <body>; the <title> is passed as a prop. */}
-<Layout title={`${profile.name} — Links`}>
+<Layout title={`${profile.name}`}>
   {/* The profile stays in its own pane while posts scroll beside it. */}
   <div class="page-shell">
     <main class="contact mx-auto max-w-md text-center">
